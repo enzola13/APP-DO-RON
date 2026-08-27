@@ -1,0 +1,6 @@
+{
+  "name": "Ron do Povo - Deputado Estadual",
+  "description": "Página oficial institucional e informativa de Ron do Povo (11.333) - Candidato a Deputado Estadual pela Bahia - Feira de Santana e Região.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
